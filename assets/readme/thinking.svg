@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170"><title>和差问题 · 画图看清相差的八本书</title><rect width="1000" height="170" fill="#103d3b"/><g font-family="Microsoft YaHei, sans-serif" fill="white"><text x="34" y="38" font-size="19" fill="#8ce2c5">知页　/　第 5 步 / 共 5 步</text><text x="34" y="86" font-size="28" font-weight="700">小红 20 本，小明 28 本</text><text x="34" y="133" font-size="24" fill="#b9f2dd">28 ＋ 20 = 48，28 − 20 = 8</text>
+<g font-size="21" text-anchor="middle"><text x="564" y="63">小红</text><text x="564" y="123">小明</text>
+<rect x="610" y="35" width="210" height="40" rx="6" fill="#8ce2c5"/><rect x="610" y="95" width="210" height="40" rx="6" fill="#8ce2c5"/>
+<g fill="#103d3b" font-weight="bold"><text x="715" y="63">20 本</text><text x="715" y="123">20 本</text>
+<g transform="translate(0 0)" opacity="1"><rect x="824" y="95" width="84" height="40" rx="6" fill="#ffc47d"/><text x="866" y="123">8 本</text></g></g>
+<path d="M920 35 h12 v100 h-12" stroke="#a8dfd2" stroke-width="2" fill="none"/><text x="966" y="92">48</text></g></g></svg>
