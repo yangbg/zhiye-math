@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>数学读题画布</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<main id="stage" aria-label="数学试卷自由画布" tabindex="0">
+  <div id="world">
+    <svg id="wires" width="1" height="1" aria-hidden="true"></svg>
+  </div>
+</main>
+<nav id="dock" aria-label="画布工具">
+  <button id="choose" aria-expanded="false" aria-controls="picker" title="选题和翻页" data-icon="list">选题 <span id="pageNum"></span></button>
+  <i></i>
+  <button id="write" aria-expanded="false" aria-controls="palette" title="自由书写" data-icon="pen">书写</button>
+  <i></i>
+  <button id="minus" title="缩小" data-icon="minus"></button>
+  <button id="zoom" title="恢复 100% 缩放">100%</button>
+  <button id="plus" title="放大" data-icon="plus"></button>
+  <button id="fit" title="适合当前页宽度" data-icon="fit"></button>
+  <i></i>
+  <button id="more" title="更多操作" data-icon="dots" aria-expanded="false" aria-controls="options"></button>
+</nav>
+<nav id="inkDock" aria-label="书写工具" hidden>
+ <button id="brush" title="工具和颜色" aria-controls="palette" aria-expanded="false"></button>
+ <button id="rub" data-icon="eraser" title="橡皮擦"></button>
+ <button id="pan" data-icon="hand" title="移动画布"></button>
+ <i></i>
+ <button id="undo" data-icon="undo" title="撤销"></button>
+ <button id="redo" data-icon="redo" title="重做"></button>
+ <button id="finishInk">完成</button>
+</nav>
+<section id="palette" class="popup" aria-label="自由书写" hidden>
+ <div class="utensils">
+   <button data-tool="pen" data-icon="pen">铅笔</button>
+   <button data-tool="marker" data-icon="marker">荧光笔</button>
+   <button data-tool="line" data-icon="line">辅助线</button>
+   <button data-tool="eraser" data-icon="eraser">橡皮擦</button>
+ </div>
+ <div id="swatches" aria-label="颜色"></div>
+ <div id="widths" aria-label="粗细"></div>
+ <div class="stationery">
+  <button data-add="draft" data-icon="file">草稿纸</button>
+  <button data-add="note" data-icon="note">便签</button>
+  <button data-add="text" data-icon="type">文字</button>
+ </div>
+</section>
+<section id="picker" class="popup" aria-label="选题和翻页" hidden>
+ <div class="popupHead"><b id="name"></b><button data-icon="close" title="关闭选题" data-close></button></div>
+ <div id="info"></div>
+ <div id="toc"></div>
+</section>
+<section id="options" class="popup" aria-label="更多操作" hidden>
+ <button id="expand" data-icon="book">展开全部</button>
+ <button id="all" data-icon="fit">查看整个画布</button>
+ <button id="restore" data-icon="restart">恢复布局</button>
+ <button id="full" data-icon="full">全屏</button>
+ <button id="help" data-icon="help">图例与使用说明</button>
+</section>
+<dialog id="guide">
+ <div class="popupHead"><b>读题画布</b><button id="dismiss" data-icon="close" title="关闭说明"></button></div>
+ <section id="legend"></section>
+ <p><b>点击审题</b>点击原题逐步读题、补画关系图。拖动审题卡标题可移开卡片。点回放从第一步重演，关闭后本题自动标记清除，手写内容保留。</p>
+ <p><b>自由书写</b>点“书写”选笔，点当前工具更换颜色、粗细或加草稿纸、便签和文字。拖标题移动，橡皮擦按整笔擦除新增笔迹。手掌可平移，点“完成”返回学习。撤销和重做支持 Ctrl + Z 和 Ctrl + Shift + Z。刷新前请自行保留需要的内容。</p>
+ <p><b>移动与缩放</b>拖空白处平移，拖试卷上沿或页边移动整页。滚轮或双指缩放，Shift 加滚轮上下平移。点“选题”找题目，点“更多”可查看整个画布。</p>
+ <p><b>独立摆放</b>拖卡片的标题，也可以把算式和图解单独拖出。点“归位”让卡片重新跟随。恢复布局会还原所有位置，保留讲解进度。</p>
+ <p><b>学霸示范</b>各方法从易到难向右串联。拖动画布查看完整解答，点纸张图标定位原题。手机上向上拖动查看试卷下方的卡片。刷新可重新审题。</p>
+ <p><b>分析新试卷</b>回到对话中发送 PDF、Word 或图片，并说明“分析这份数学试卷并生成离线读题画布”。模糊内容可按题号补充。画布包含原卷，分享前请留意个人信息。</p>
+</dialog>
+<div id="notice" role="status"></div>
+<script id="payload" type="application/json">/*DATA*/</script>
+<script>/*INK*/</script>
+<script>/*SCRIPT*/</script>
+</body></html>
